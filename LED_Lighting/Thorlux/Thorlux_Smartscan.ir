@@ -1,0 +1,16 @@
+Filetype: IR signals file
+Version: 1
+#
+# Model: Thorlux Smartscan
+#
+name: Off
+type: raw
+frequency: 36000
+duty_cycle: 0.250000
+data: 833 833 833 833 833 833 833 833 833 833 1667 1667 833 833 833 833 833 833 1667 1667 1667
+#
+name: On
+type: raw
+frequency: 36000
+duty_cycle: 0.250000
+data: 833 833 833 833 833 833 833 833 833 833 1667 1667 833 833 833 833 833 833 1667 833 833 1667 833
