@@ -3,13 +3,13 @@ Version: 1
 #
 # Model: Thorlux Smartscan
 #
-name: Off
+name: Power_off
 type: raw
 frequency: 36000
 duty_cycle: 0.250000
 data: 833 833 833 833 833 833 833 833 833 833 1667 1667 833 833 833 833 833 833 1667 1667 1667
 #
-name: On
+name: Power_on
 type: raw
 frequency: 36000
 duty_cycle: 0.250000
